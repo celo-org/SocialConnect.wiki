@@ -24,11 +24,14 @@ But to start completing the content and aggregating pages, some will be linked h
 - Clients:
   - Attestation Service
   - ODIS
+    - Explainer video: "[Celo Tech Talks Part 10 - Keeping Phone Numbers Private](https://www.youtube.com/watch?v=zxYyneRDOZk&list=PLsQbsop73cfG9JJQvUC7UscbiYpTX14Pw)"
+    - Explainer video: "[Sneak Peek Account Recovery](https://www.youtube.com/watch?v=RWoMQH7tOZg)"
   - Komenci
+    - Explainer video: "[Celo Tech Talks Part 13 - Feeless Onboarding](https://www.youtube.com/watch?v=uX70_mXl7Zc&list=PLsQbsop73cfGmUdABArPaXagPB2EpBkNc&index=15)"
 - SDKs
   - Contractkit (smart contract wrappers)
   - @celo/identity
-  - [celo-org/celo-poprf-rs](https://github.com/celo-org/celo-poprf-rs)
+  - [celo-org/celo-poprf-rs](https://github.com/celo-org/celo-poprf-rs) (used for pin encrypted account recovery)
 - Tutorials: 
   - Github: [critesjosh/register-number](https://github.com/critesjosh/register-number)
 - Open source implementations: 
@@ -37,6 +40,7 @@ But to start completing the content and aggregating pages, some will be linked h
 - Celo Improvement Proposals (CIPs):
   - CIP3: [Identity Claims and Metadata](https://github.com/celo-org/celo-proposals/blob/master/CIPs/cip-0003.md)
   - CIP8: [Expand Metadata to general off-chain storage](https://github.com/celo-org/celo-proposals/blob/master/CIPs/cip-0008.md) (relates to "[Stokado](https://github.com/celo-org/stokado)", a service used by Valora)
+    - Explainer video: "[Celo Tech Talks CIP-8](https://www.youtube.com/watch?v=9Z7rLS228hA&list=PLsQbsop73cfGmUdABArPaXagPB2EpBkNc&index=21_"
   - CIP40: [Extension to ODIS for Password Hashing](https://github.com/celo-org/celo-proposals/blob/master/CIPs/cip-0040.md)
 - Celo Governance Proposals (CGPs):
   - (Add CGP that released core contracts with proxies)
