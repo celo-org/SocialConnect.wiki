@@ -2,9 +2,8 @@ Most of these pages live on:
 - the official Celo documentation site: [docs.celo.org](https://docs.celo.org/)
 - or in markdown format on Github: [celo-org/docs](https://github.com/celo-org/docs)
 
-But to start completing the content and aggregating pages, some will be available here.
+But to start completing the content and aggregating pages, some will be linked here:
 
-Here are some relevant pages:
 - General overview: 
   - Discovery: https://docs.celo.org/celo-codebase/protocol/identity
   - Pin Encrypted Account recovery: https://docs.celo.org/celo-codebase/protocol/identity/encrypted-cloud-backup
