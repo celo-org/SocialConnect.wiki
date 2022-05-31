@@ -1,7 +1,7 @@
 # Encrypted Payment Comments
 
 👇 _Exact replica from [Celo Encrypted Payment Comments
- docs](https://docs.celo.org/celo-codebase/protocol/transactions/tx-comment-encryption)_
+ docs](https://docs.celo.org/celo-codebase/protocol/transactions/tx-comment-encryption) to have have all sources in a single place (for editing purposes)_
 
 Overview of encrypted payment comments and its technical details related to symmetric and asymmetric encryption.
 
