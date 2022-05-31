@@ -1,8 +1,6 @@
+# Escrow
+
 👇 _Exact replica from [Celo Escrow contract docs](https://docs.celo.org/celo-codebase/protocol/transactions/escrow)_
-
----
-
-# Escrow 
 
 Introduction to the Celo Escrow contract and how to use it to withdraw, revoke, and reclaim funds.
 
